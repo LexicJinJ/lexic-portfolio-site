@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shuyu Jin / Lexic — character behaviour prototype" />
+  <title>Shuyu Jin / Lexic — Character Behaviour Prototype v2</title>
+  <link rel="stylesheet" href="./styles.css?v=10-composition" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span>ENTER</span></div>
+
+  <header class="site-header">
+    <a class="brand hover-target" href="#top"><span>Shuyu Jin</span><span>/</span><span>Lexic</span></a>
+    <nav><a class="hover-target" href="#selected-work">Selected Work</a><span>Character Test 01</span></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-grid">
+        <p class="eyebrow reveal">Selected Works &amp; Ongoing Experiments</p>
+
+        <div class="hero-stage" id="hero-stage">
+          <h1 class="hero-title" aria-label="Come in. Stay curious.">
+            <span class="line reveal">Come in.</span>
+            <span class="line reveal delay-1">Stay curious.</span>
+          </h1>
+
+          <div class="character-path" id="character-path" aria-label="Animated colourful character behaving within the right side of the homepage">
+            <div class="character-shell" id="character-shell">
+              <video
+                id="hero-character"
+                class="hero-character"
+                muted
+                playsinline
+                preload="auto"
+                poster="./assets/character-poster.png"
+              >
+                <source src="./assets/character-original.webm" type="video/webm" />
+                <source src="./assets/character-original.mov" type="video/quicktime" />
+              </video>
+            </div>
+          </div>
+
+          <div class="behaviour-label" id="behaviour-label" aria-live="polite">ENTERING</div>
+        </div>
+
+        <div class="hero-footer reveal delay-2">
+          <p>A playful digital exhibition with editorial structure.</p>
+          <a class="scroll-link hover-target" href="#selected-work">Scroll to enter <span>↘</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="exhibition" id="selected-work" aria-labelledby="exhibition-title">
+      <div class="exhibition-stage">
+        <div class="exhibition-intro">
+          <p>Homepage Exhibition / 01—04</p>
+          <h2 id="exhibition-title">Four things<br />are waking up.</h2>
+          <span>Keep scrolling to let them in.</span>
+        </div>
+
+        <div class="exhibition-field" id="exhibition-field">
+          <a class="exhibition-object object-five-senses view-target" data-reveal="0" href="./five-senses.html" aria-label="Enter Prophet's Handbook for the Five Senses">
+            <span class="object-motion">
+              <span class="object-form five-senses-form" aria-hidden="true">
+                <svg class="material-svg" viewBox="0 0 600 520" role="presentation">
+                  <defs>
+                    <linearGradient id="five-base" x1="0%" y1="12%" x2="100%" y2="88%">
+                      <stop offset="0%" stop-color="#52D8A2"/>
+                      <stop offset="42%" stop-color="#92E6EB"/>
+                      <stop offset="72%" stop-color="#FD4D57"/>
+                      <stop offset="100%" stop-color="#FD9DF1"/>
+                    </linearGradient>
+                    <radialGradient id="five-warm" cx="38%" cy="34%" r="70%">
+                      <stop offset="0%" stop-color="#FDDF0B"/>
+                      <stop offset="38%" stop-color="#FD4D57"/>
+                      <stop offset="100%" stop-color="#FD4D57" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="five-cool" cx="58%" cy="45%" r="68%">
+                      <stop offset="0%" stop-color="#92E6EB"/>
+                      <stop offset="46%" stop-color="#52D8A2"/>
+                      <stop offset="100%" stop-color="#52D8A2" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="five-pink" cx="48%" cy="44%" r="66%">
+                      <stop offset="0%" stop-color="#FD9DF1"/>
+                      <stop offset="48%" stop-color="#FD4D57"/>
+                      <stop offset="100%" stop-color="#FD4D57" stop-opacity="0"/>
+                    </radialGradient>
+                    <filter id="five-matter" x="-24%" y="-24%" width="148%" height="148%">
+                      <feTurbulence type="fractalNoise" baseFrequency=".007 .011" numOctaves="2" seed="8" result="noise"/>
+                      <feDisplacementMap in="SourceGraphic" in2="noise" scale="18" xChannelSelector="R" yChannelSelector="G">
+                        <animate attributeName="scale" values="15;20;15" dur="16s" repeatCount="indefinite"/>
+                      </feDisplacementMap>
+                      <feGaussianBlur stdDeviation="6"/>
+                    </filter>
+                    <mask id="five-shape-mask" maskUnits="userSpaceOnUse" x="-80" y="-80" width="760" height="680">
+                      <path d="M108 103C187 34 333 28 451 89C548 139 578 239 544 349C514 450 422 493 299 480C169 467 62 397 67 285C70 211 40 162 108 103Z" fill="white" filter="url(#five-matter)"/>
+                    </mask>
+                  </defs>
+                  <g mask="url(#five-shape-mask)">
+                    <rect width="600" height="520" fill="url(#five-base)"/>
+                    <ellipse cx="420" cy="152" rx="205" ry="177" fill="url(#five-warm)" transform="rotate(18 420 152)"/>
+                    <ellipse cx="157" cy="213" rx="218" ry="191" fill="url(#five-cool)" transform="rotate(-24 157 213)"/>
+                    <ellipse cx="364" cy="405" rx="244" ry="172" fill="url(#five-pink)" transform="rotate(-10 364 405)"/>
+                  </g>
+                </svg>
+              </span>
+              <span class="object-reveal">
+                <strong>Prophet’s Handbook<br />for the Five Senses</strong>
+                <em>A field guide for noticing what usually escapes attention.</em>
+              </span>
+            </span>
+          </a>
+
+          <a class="exhibition-object object-wenzhou view-target" data-reveal="0.25" href="./wenzhou-dialect.html" aria-label="Enter Wenzhou Dialect">
+            <span class="object-motion">
+              <span class="object-form wenzhou-form" aria-hidden="true">
+                <svg class="material-svg" viewBox="0 0 600 480" role="presentation">
+                  <defs>
+                    <linearGradient id="wenzhou-base" x1="4%" y1="18%" x2="96%" y2="78%">
+                      <stop offset="0%" stop-color="#26A5C0"/>
+                      <stop offset="46%" stop-color="#BFF29B"/>
+                      <stop offset="72%" stop-color="#F2E963"/>
+                      <stop offset="100%" stop-color="#F28749"/>
+                    </linearGradient>
+                    <radialGradient id="wenzhou-blue" cx="48%" cy="48%" r="64%">
+                      <stop offset="0%" stop-color="#26A5C0"/>
+                      <stop offset="58%" stop-color="#26A5C0"/>
+                      <stop offset="100%" stop-color="#26A5C0" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="wenzhou-green" cx="50%" cy="44%" r="67%">
+                      <stop offset="0%" stop-color="#BFF29B"/>
+                      <stop offset="48%" stop-color="#F2E963"/>
+                      <stop offset="100%" stop-color="#F2E963" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="wenzhou-orange" cx="42%" cy="48%" r="68%">
+                      <stop offset="0%" stop-color="#F28749"/>
+                      <stop offset="50%" stop-color="#F2E963"/>
+                      <stop offset="100%" stop-color="#F2E963" stop-opacity="0"/>
+                    </radialGradient>
+                    <filter id="wenzhou-matter" x="-24%" y="-24%" width="148%" height="148%">
+                      <feTurbulence type="fractalNoise" baseFrequency=".009 .006" numOctaves="2" seed="17" result="noise"/>
+                      <feDisplacementMap in="SourceGraphic" in2="noise" scale="16" xChannelSelector="R" yChannelSelector="B">
+                        <animate attributeName="scale" values="13;18;13" dur="18s" repeatCount="indefinite"/>
+                      </feDisplacementMap>
+                      <feGaussianBlur stdDeviation="6"/>
+                    </filter>
+                    <mask id="wenzhou-shape-mask" maskUnits="userSpaceOnUse" x="-80" y="-80" width="760" height="640">
+                      <path d="M83 177C112 74 232 38 351 59C469 80 563 157 547 264C531 369 431 441 300 430C173 420 57 363 58 269C59 233 70 211 83 177Z" fill="white" filter="url(#wenzhou-matter)"/>
+                    </mask>
+                  </defs>
+                  <g mask="url(#wenzhou-shape-mask)">
+                    <rect width="600" height="480" fill="url(#wenzhou-base)"/>
+                    <ellipse cx="172" cy="250" rx="201" ry="172" fill="url(#wenzhou-blue)" transform="rotate(13 172 250)"/>
+                    <ellipse cx="335" cy="122" rx="226" ry="152" fill="url(#wenzhou-green)" transform="rotate(-18 335 122)"/>
+                    <ellipse cx="446" cy="337" rx="218" ry="163" fill="url(#wenzhou-orange)" transform="rotate(21 446 337)"/>
+                  </g>
+                </svg>
+              </span>
+              <span class="object-reveal">
+                <strong>Wenzhou Dialect</strong>
+                <em>A language carried through bends, memory and sound.</em>
+              </span>
+            </span>
+          </a>
+
+          <a class="exhibition-object object-fantasy view-target" data-reveal="0.5" href="/projects/fantasy-tax/" aria-label="Enter Fantasy Tax, work in progress">
+            <span class="object-motion">
+              <span class="object-form fantasy-form" aria-hidden="true">
+                <svg class="material-svg" viewBox="0 0 600 580" role="presentation">
+                  <defs>
+                    <linearGradient id="fantasy-colour" x1="8%" y1="12%" x2="92%" y2="90%">
+                      <stop offset="0%" stop-color="#63B8C5"/>
+                      <stop offset="26%" stop-color="#CDE491"/>
+                      <stop offset="52%" stop-color="#EA6E52"/>
+                      <stop offset="76%" stop-color="#F088F4"/>
+                      <stop offset="100%" stop-color="#FFCC33"/>
+                    </linearGradient>
+                    <radialGradient id="fantasy-core" cx="43%" cy="42%" r="60%">
+                      <stop offset="0%" stop-color="white"/>
+                      <stop offset="46%" stop-color="white"/>
+                      <stop offset="68%" stop-color="white" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="fantasy-mid-ring" cx="48%" cy="48%" r="66%">
+                      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+                      <stop offset="38%" stop-color="white" stop-opacity="0"/>
+                      <stop offset="52%" stop-color="white"/>
+                      <stop offset="78%" stop-color="white"/>
+                      <stop offset="94%" stop-color="white" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="fantasy-outer-ring" cx="48%" cy="48%" r="69%">
+                      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+                      <stop offset="66%" stop-color="white" stop-opacity="0"/>
+                      <stop offset="80%" stop-color="white"/>
+                      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+                    </radialGradient>
+                    <pattern id="fantasy-dots-large" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="6.3" fill="white"/></pattern>
+                    <pattern id="fantasy-dots-small" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="12.5" cy="12.5" r="2.7" fill="white"/></pattern>
+                    <pattern id="fantasy-print-large" width="54" height="54" patternUnits="userSpaceOnUse">
+                      <circle cx="11" cy="12" r="7" fill="#CDE491"/><circle cx="39" cy="15" r="6.5" fill="#63B8C5"/><circle cx="26" cy="40" r="7.5" fill="#EA6E52"/><circle cx="50" cy="43" r="5.5" fill="#F088F4"/><circle cx="3" cy="43" r="5" fill="#FFCC33"/>
+                    </pattern>
+                    <pattern id="fantasy-print-small" width="68" height="68" patternUnits="userSpaceOnUse">
+                      <circle cx="12" cy="14" r="3.2" fill="#63B8C5"/><circle cx="48" cy="10" r="2.8" fill="#CDE491"/><circle cx="31" cy="39" r="2.5" fill="#F088F4"/><circle cx="62" cy="51" r="2.2" fill="#FFCC33"/><circle cx="7" cy="61" r="2" fill="#EA6E52"/>
+                    </pattern>
+                    <mask id="fantasy-core-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="600" height="580" style="mask-type:luminance"><rect width="600" height="580" fill="url(#fantasy-core)"/></mask>
+                    <mask id="fantasy-mid-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="600" height="580" style="mask-type:luminance"><rect width="600" height="580" fill="url(#fantasy-mid-ring)"/></mask>
+                    <mask id="fantasy-outer-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="600" height="580" style="mask-type:luminance"><rect width="600" height="580" fill="url(#fantasy-outer-ring)"/></mask>
+                    <mask id="fantasy-large-dots" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="600" height="580" style="mask-type:luminance"><rect width="600" height="580" fill="url(#fantasy-dots-large)"/></mask>
+                    <mask id="fantasy-small-dots" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="600" height="580" style="mask-type:luminance"><rect width="600" height="580" fill="url(#fantasy-dots-small)"/></mask>
+                    <filter id="fantasy-print" x="-15%" y="-15%" width="130%" height="130%">
+                      <feTurbulence type="fractalNoise" baseFrequency=".006" numOctaves="2" seed="23" result="noise"/>
+                      <feDisplacementMap in="SourceGraphic" in2="noise" scale="13">
+                        <animate attributeName="scale" values="10;15;10" dur="17s" repeatCount="indefinite"/>
+                      </feDisplacementMap>
+                    </filter>
+                    <mask id="fantasy-shape-mask" maskUnits="userSpaceOnUse" x="-70" y="-70" width="740" height="720">
+                      <path d="M92 199C88 93 204 39 313 58C398 20 514 71 523 176C575 246 532 340 484 382C470 493 360 545 269 501C162 526 63 455 75 355C20 296 34 229 92 199Z" fill="white" filter="url(#fantasy-print)"/>
+                    </mask>
+                  </defs>
+                  <g mask="url(#fantasy-shape-mask)">
+                    <rect width="600" height="580" fill="url(#fantasy-colour)" opacity=".08"/>
+                    <rect width="600" height="580" fill="url(#fantasy-print-large)" mask="url(#fantasy-mid-mask)"/>
+                    <rect width="600" height="580" fill="url(#fantasy-print-small)" mask="url(#fantasy-outer-mask)"/>
+                    <rect width="600" height="580" fill="url(#fantasy-colour)" mask="url(#fantasy-core-mask)"/>
+                  </g>
+                </svg>
+              </span>
+              <span class="object-reveal">
+                <strong>Fantasy Tax <small>WIP</small></strong>
+                <em>A cheerful bureaucracy for impossible things.</em>
+              </span>
+            </span>
+          </a>
+
+          <a class="exhibition-object object-truth view-target" data-reveal="0.75" href="/projects/manufactured-truth/" aria-label="Enter Manufactured Truth">
+            <span class="object-motion">
+              <span class="object-form truth-form" aria-hidden="true">
+                <svg class="material-svg" viewBox="0 0 560 500" role="presentation">
+                  <defs>
+                    <linearGradient id="truth-colour" x1="8%" y1="12%" x2="94%" y2="88%">
+                      <stop offset="0%" stop-color="#ED242C"/>
+                      <stop offset="44%" stop-color="#ED242C"/>
+                      <stop offset="64%" stop-color="#F4F1EA"/>
+                      <stop offset="82%" stop-color="#151515"/>
+                      <stop offset="100%" stop-color="#ED242C"/>
+                    </linearGradient>
+                    <radialGradient id="truth-core" cx="44%" cy="45%" r="62%">
+                      <stop offset="0%" stop-color="white"/>
+                      <stop offset="44%" stop-color="white"/>
+                      <stop offset="68%" stop-color="white" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="truth-mid-ring" cx="47%" cy="48%" r="67%">
+                      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+                      <stop offset="38%" stop-color="white" stop-opacity="0"/>
+                      <stop offset="53%" stop-color="white"/>
+                      <stop offset="79%" stop-color="white"/>
+                      <stop offset="95%" stop-color="white" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="truth-outer-ring" cx="47%" cy="48%" r="70%">
+                      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+                      <stop offset="67%" stop-color="white" stop-opacity="0"/>
+                      <stop offset="81%" stop-color="white"/>
+                      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+                    </radialGradient>
+                    <pattern id="truth-dots-large" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="8.5" cy="8.5" r="5.8" fill="white"/></pattern>
+                    <pattern id="truth-dots-small" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="2.5" fill="white"/></pattern>
+                    <pattern id="truth-print-large" width="52" height="52" patternUnits="userSpaceOnUse">
+                      <circle cx="11" cy="12" r="7" fill="#ED242C"/><circle cx="38" cy="15" r="6.5" fill="#F4F1EA"/><circle cx="25" cy="39" r="7.5" fill="#151515"/><circle cx="49" cy="43" r="5.5" fill="#ED242C"/>
+                    </pattern>
+                    <pattern id="truth-print-small" width="66" height="66" patternUnits="userSpaceOnUse">
+                      <circle cx="11" cy="13" r="3" fill="#ED242C"/><circle cx="47" cy="10" r="2.7" fill="#F4F1EA"/><circle cx="30" cy="38" r="2.4" fill="#151515"/><circle cx="60" cy="50" r="2.1" fill="#ED242C"/>
+                    </pattern>
+                    <mask id="truth-core-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="560" height="500" style="mask-type:luminance"><rect width="560" height="500" fill="url(#truth-core)"/></mask>
+                    <mask id="truth-mid-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="560" height="500" style="mask-type:luminance"><rect width="560" height="500" fill="url(#truth-mid-ring)"/></mask>
+                    <mask id="truth-outer-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="560" height="500" style="mask-type:luminance"><rect width="560" height="500" fill="url(#truth-outer-ring)"/></mask>
+                    <mask id="truth-large-dots" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="560" height="500" style="mask-type:luminance"><rect width="560" height="500" fill="url(#truth-dots-large)"/></mask>
+                    <mask id="truth-small-dots" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="560" height="500" style="mask-type:luminance"><rect width="560" height="500" fill="url(#truth-dots-small)"/></mask>
+                    <filter id="truth-print" x="-15%" y="-15%" width="130%" height="130%">
+                      <feTurbulence type="fractalNoise" baseFrequency=".007" numOctaves="2" seed="31" result="noise"/>
+                      <feDisplacementMap in="SourceGraphic" in2="noise" scale="11">
+                        <animate attributeName="scale" values="9;13;9" dur="19s" repeatCount="indefinite"/>
+                      </feDisplacementMap>
+                    </filter>
+                    <mask id="truth-shape-mask" maskUnits="userSpaceOnUse" x="-70" y="-70" width="700" height="640">
+                      <path d="M80 164C124 64 233 53 319 81C407 37 514 108 503 210C554 295 481 393 411 411C348 482 224 461 186 414C80 414 31 338 62 269C36 226 45 190 80 164Z" fill="white" filter="url(#truth-print)"/>
+                    </mask>
+                  </defs>
+                  <g mask="url(#truth-shape-mask)">
+                    <rect width="560" height="500" fill="url(#truth-colour)" opacity=".08"/>
+                    <rect width="560" height="500" fill="url(#truth-print-large)" mask="url(#truth-mid-mask)"/>
+                    <rect width="560" height="500" fill="url(#truth-print-small)" mask="url(#truth-outer-mask)"/>
+                    <rect width="560" height="500" fill="url(#truth-colour)" mask="url(#truth-core-mask)"/>
+                    <circle cx="442" cy="105" r="12" fill="#FDDF0B"/>
+                  </g>
+                </svg>
+              </span>
+              <span class="object-reveal">
+                <strong>Manufactured Truth</strong>
+                <em>Fragments assembled until fiction looks official.</em>
+              </span>
+            </span>
+          </a>
+        </div>
+
+        <div class="exhibition-progress" aria-hidden="true"><span id="exhibition-progress"></span></div>
+        <p class="exhibition-count" id="exhibition-count" aria-live="polite">01 object present</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
